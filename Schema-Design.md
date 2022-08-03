@@ -9,8 +9,8 @@
 Table owners {
     id int [pk]
     name varchar(255) [not null]
-    created_at timestamp [not null]
-    updated_at timestamp [not null]
+    created_at timestamp [not null] [default current timestamp]
+    updated_at timestamp [not null] [default current timestamp]
 }
 ```
 
@@ -22,8 +22,8 @@ Table shops {
     owner_id [ref: > owners.id, not null]
     name varchar(255) [not null]
     address varchar(255) [not null]
-    created_at timestamp [not null]
-    updated_at timestamp [not null]
+    created_at timestamp [not null] [default current timestamp]
+    updated_at timestamp [not null] [default current timestamp]
 }
 ```
 
@@ -35,7 +35,7 @@ Table menus {
     shop_id [ref: > shops.id, not null]
     name varchar(255)
     price int [not null]
-    created_at timestamp [not null]
-    updated_at timestamp [not null]
+    created_at timestamp [not null] [default current timestamp]
+    updated_at timestamp [not null] [default current timestamp]
 }
 ```
