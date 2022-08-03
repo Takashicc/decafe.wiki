@@ -9,6 +9,8 @@
 Table owners {
     id int [pk]
     name varchar(255) [not null]
+    created_at timestamp [not null]
+    updated_at timestamp [not null]
 }
 ```
 
@@ -33,5 +35,7 @@ Table menus {
     shop_id [ref: > shop.id, not null]
     name varchar(255)
     price int [not null]
+    created_at timestamp [not null]
+    updated_at timestamp [not null]
 }
 ```
