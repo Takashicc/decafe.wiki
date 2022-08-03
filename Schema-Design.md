@@ -19,7 +19,7 @@ Table owners {
 ```
 Table shops {
     id int [pk]
-    owner_id [ref: > owner.id, not null]
+    owner_id [ref: > owners.id, not null]
     name varchar(255) [not null]
     address varchar(255) [not null]
     created_at timestamp [not null]
@@ -32,7 +32,7 @@ Table shops {
 ```
 Table menus {
     id int [pk]
-    shop_id [ref: > shop.id, not null]
+    shop_id [ref: > shops.id, not null]
     name varchar(255)
     price int [not null]
     created_at timestamp [not null]
