@@ -11,6 +11,7 @@ Table owners {
     name varchar(255) [not null]
     created_at timestamp [not null] [default current timestamp]
     updated_at timestamp [not null] [default current timestamp]
+    password varchar(72) [not null]
 }
 ```
 
