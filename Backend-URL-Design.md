@@ -1,0 +1,22 @@
+- Shop
+  - GET `/api/v1/shops/:id`
+    - Get shop detail by id
+  - POST `/api/v1/shops`
+    - Create shop data
+  - PUT `/api/v1/shops/:id`
+    - Update shop data by id
+  - DELETE `/api/v1/shops/:id`
+    - Delete shop data by id
+
+- Menu
+  - GET `/api/v1/menus/:id`
+    - Get menu detail by id
+  - POST `/api/v1/menus`
+    - Create menu data
+  - PUT `/api/v1/menus/:id`
+    - Update menu data by id
+  - DELETE `/api/v1/menus/:id`
+    - Delete menu data by id
+
+- Owner
+  - TODO
