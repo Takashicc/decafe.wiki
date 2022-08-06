@@ -14,5 +14,8 @@
 - `/owners/login`
   - Login page for owner
 
-- `/owners/createAccount`
-  - Create account page for owner
+- `/owners/logout`
+  - Logout page for owner
+
+- `/owners/new`
+  - Sign up page for owner
