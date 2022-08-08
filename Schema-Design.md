@@ -23,6 +23,8 @@ Table shops {
     owner_id [ref: > owners.id, not null]
     name varchar(255) [not null]
     address varchar(255) [not null]
+    latitude float [not null]
+    longtitude float [not null]
     created_at timestamp [not null] [default current timestamp]
     updated_at timestamp [not null] [default current timestamp]
 }
